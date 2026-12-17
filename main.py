@@ -8,6 +8,7 @@ import os
 TEXT = "I set five alarms. I slept through all five, then dreamed I was already at work. Woke up at 9. Leaving now."
 
 assert 1 <= len(TEXT) <= 180, f"entry must be 1-180 chars, got {len(TEXT)}"
+# Kit brief gate: entry must be at most 25 words.
 assert len(TEXT.split()) <= 25, f"entry must be <= 25 words, got {len(TEXT.split())}"
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
